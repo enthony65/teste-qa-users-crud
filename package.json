@@ -1,0 +1,11 @@
+{
+  "name": "teste_qa_jr",
+  "private": true,
+  "scripts": {
+    "cypress:open": "npx cypress open",
+    "cypress:run": "npx cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^15.11.0"
+  }
+}

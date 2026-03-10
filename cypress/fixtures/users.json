@@ -1,0 +1,64 @@
+{
+  "validUser": {
+    "name": "João da Silva",
+    "email": "joao.silva@empresa.com.br",
+    "telephone": "11987654321",
+    "birthDate": "1990-01-15",
+    "birthCity": "São Paulo"
+  },
+  "invalidEmailUser": {
+    "name": "Carlos Almeida",
+    "invalidEmail": "carlos.almeidaempresa.com.br",
+    "telephone": "11991234567",
+    "birthDate": "1992-05-20"
+  },
+  "invalidPhoneUser": {
+    "name": "Lucas Oliveira",
+    "email": "lucas.oliveira@empresa.com.br",
+    "invalidTelephone": "telefone-invalido",
+    "birthDate": "1993-07-30"
+  },
+  "invalidBirthDateUser": {
+    "name": "Ana Pereira",
+    "email": "ana.pereira@empresa.com.br",
+    "telephone": "11993456789",
+    "invalidBirthDate": "9999-12-31"
+  },
+  "noCompanyUser": {
+    "name": "Bruno Lima",
+    "email": "bruno.lima@empresa.com.br",
+    "telephone": "11991112222",
+    "birthDate": "1988-03-10"
+  },
+  "closeWithoutSaveUser": {
+    "name": "Fernanda Costa",
+    "email": "fernanda.costa@empresa.com.br",
+    "telephone": "11992223333",
+    "birthDate": "1995-08-22"
+  },
+  "listingUser": {
+    "name": "Paulo Henrique",
+    "email": "paulo.henrique@empresa.com.br",
+    "telephone": "11993334444",
+    "birthDate": "1991-04-15",
+    "birthCity": "São Paulo"
+  },
+  "editUser": {
+    "name": "Mariana Rocha",
+    "email": "mariana.rocha@empresa.com.br",
+    "telephone": "11994445555",
+    "birthDate": "1990-06-10"
+  },
+  "deleteUser": {
+    "name": "Rafael Gomes",
+    "email": "rafael.gomes@empresa.com.br",
+    "telephone": "11995556666",
+    "birthDate": "1985-09-25"
+  },
+  "longTextUser": {
+    "longText": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore",
+    "telephone": "11999990000",
+    "birthDate": "1992-01-01"
+  }
+}
+
